@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Spotify Öneri Motorum</title>
+    <style>
+        body { font-family: sans-serif; background-color: #1DB954; color: white; text-align: center; padding: 50px; }
+        .kutu { background-color: #191414; width: 50%; margin: 0 auto; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.5); }
+        h1 { color: #1DB954; }
+        ul { list-style-type: none; padding: 0; }
+        li { background: #333; margin: 5px; padding: 10px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="kutu">
+        <h1>🎵 En Çok Dinlediğin Şarkılar</h1>
+        <p>Spotify verilerine göre senin favorilerin:</p>
+        
+        <ul>
+            {% for sarki in sarkilar %}
+                <li>
+                    <strong>{{ sarki.sanatci }}</strong> - {{ sarki.isim }}
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
